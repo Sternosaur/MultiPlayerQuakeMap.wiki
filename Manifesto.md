@@ -1,0 +1,1 @@
+This Manifesto is a placeholder
